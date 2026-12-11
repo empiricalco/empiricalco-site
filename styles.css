@@ -430,6 +430,30 @@ ul[role="list"], ol { list-style: none; padding: 0; }
   .work__type { grid-column: 10 / -1; justify-self: end; text-align: right; }
 }
 
+/* Featured case: the first experience row carries more weight than the rest. */
+.work--lead { padding-block: var(--s-5); }
+.work--lead .work__sector { font-size: clamp(2.1rem, 1.3rem + 2.6vw, 3.9rem); }
+.work--lead .work__desc { max-width: 44ch; font-size: var(--fs-lead); line-height: 1.5; }
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3) var(--s-4);
+  margin-top: var(--s-2);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--line-soft);
+}
+.fact { display: grid; gap: 0.35rem; align-content: start; }
+.fact dd {
+  font-family: var(--font-display);
+  font-weight: var(--display-weight);
+  font-stretch: var(--display-stretch);
+  font-size: 1.7rem;
+  line-height: 1;
+}
+@media (min-width: 900px) {
+  .work--lead .facts { grid-column: 5 / -1; }
+}
+
 /* ---------- How we engage (band) ---------- */
 .band {
   background: var(--band);
@@ -525,6 +549,7 @@ ul[role="list"], ol { list-style: none; padding: 0; }
 .contact__intro { display: grid; gap: var(--s-3); align-content: start; }
 .contact__email { font-size: var(--fs-lead); }
 .contact__email a { font-weight: 600; text-underline-offset: 0.25em; text-decoration-thickness: 1px; }
+.contact__place { font-size: var(--fs-small); color: var(--ink-2); }
 @media (min-width: 1024px) {
   .contact__intro { grid-column: 1 / 6; }
   .contact__form { grid-column: 7 / -1; }
