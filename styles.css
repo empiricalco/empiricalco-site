@@ -525,6 +525,7 @@ ul[role="list"], ol { list-style: none; padding: 0; }
 .contact__intro { display: grid; gap: var(--s-3); align-content: start; }
 .contact__email { font-size: var(--fs-lead); }
 .contact__email a { font-weight: 600; text-underline-offset: 0.25em; text-decoration-thickness: 1px; }
+.contact__place { font-size: var(--fs-small); color: var(--ink-2); }
 @media (min-width: 1024px) {
   .contact__intro { grid-column: 1 / 6; }
   .contact__form { grid-column: 7 / -1; }
