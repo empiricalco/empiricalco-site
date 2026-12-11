@@ -25,7 +25,9 @@ The quickest way, with no tools needed:
 
 Some things to keep in mind:
 
-- **Client names.** "Selected experience" lists work by sector only. Add a client's name only after they agree to it in writing.
+- **Client names.** "Recent work" lists work by sector only. Add a client's name only after they agree to it in writing.
+- **Featured case.** The first row in "Recent work" has a facts strip (stand size, suppliers, days on site, city, year) that is commented out in `index.html`. Fill in confirmed figures, then remove the comment markers. Do not publish estimates.
+- **Principals.** The two names and their one-line descriptions sit in the About section, under the `PRINCIPALS` comment.
 - **Email address.** `hello@empiricalco.com` appears in four places. To change it, search and replace across `index.html` and `main.js`.
 - **Page title and description** (what Google shows) are the `<title>` and `<meta name="description">` near the top of `index.html`.
 - **Ampersands** in copy are written `&amp;`, and curly apostrophes as `’`.
